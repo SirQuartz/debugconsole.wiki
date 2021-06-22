@@ -1,1 +1,4 @@
-the.
+1. Place the addon/Debug Console folder in your project's root directory.
+2. Open your Godot project and go to Project> Project Settings> Autoload.
+3. Click the folder icon next to "Path" and navigate to the debug console folder
+4. Add the `console.tscn` scene as a singleton and enable it.
