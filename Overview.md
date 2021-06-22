@@ -1,1 +1,1 @@
-Welcome to the debug console wiki!
+This debug console addon I've created for the Godot Engine is a general-purpose utility meant to make debugging and testing projects easier.
