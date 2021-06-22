@@ -1,5 +1,3 @@
-[Overview](Overview)
-
-[Installation](Installation)
-
-[Usage](Usage)
+- [Overview](Overview)
+- [Installation](Installation)
+- [Usage](Usage)
