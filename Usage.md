@@ -1,5 +1,5 @@
 ### Opening The Console
-in order to open the console simply press the "~" key. This will make the console appear or disappear if it's already visible. When the console is brought up it pauses the game, and when it's closed it unpauses the game.
+in order to open the console simply press the "debug" action. This will make the console appear or disappear if it's already visible. When the console is brought up it pauses the game, and when it's closed it unpauses the game.
 
 ### Commands
 Commands work in a prefix-command system, that is you type the prefix, followed by a space, followed by the command/value you wish to alter. Some commands are just the prefix, like the `help` command. Others, like the `cr` command, expect a value to input.
