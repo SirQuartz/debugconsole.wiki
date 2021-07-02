@@ -5,8 +5,7 @@ All you need to do is type `Object.method` where "Object" is the exact name of y
 
 There are two conditions that must be met in order for this to work. First, it will check that the node actually exists somewhere within your scene, then it will check if the node has the method your attempting to call, if both return true, then it will call the method.
 
-##
-Arguments
+## Arguments
 The debug console can currently accept up to three arguments separated by spaces.
 
 ## Example
