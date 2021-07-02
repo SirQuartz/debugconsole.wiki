@@ -1,3 +1,4 @@
 - [Overview](Overview)
 - [Installation](Installation)
-- [Usage](Usage)
+- [Commands](Commands)
+- [Method Calls](Method-Calls)
