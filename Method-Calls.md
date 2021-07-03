@@ -11,7 +11,7 @@ The debug console can currently accept up to three arguments separated by spaces
 ## Example
 `Label.hide`: if I type that and there is a node in my scene named "Label" that has the method "hide", it will call that method.
 
-`Label.set_scale Vector2(2,2)`: You can use arguments by separating them with spaces, up to three of them.
+`Sprite.set_scale Vector2(2,2)`: You can use arguments by separating them with spaces, up to three of them.
 
 ## Singletons
 If I have a singleton called "Player" with a method called "say" that prints "Hello" to the debug console I would simply call the method as I would with any other node in my scene.
